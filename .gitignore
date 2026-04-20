@@ -1,0 +1,40 @@
+# Build folders
+**/build/
+
+# Qt/qmake generated files
+**/Makefile*
+**/.qmake.stash
+**/.qmake.cache
+**/moc_*.cpp
+**/moc_predefs.h
+**/ui_*.h
+**/qrc_*.cpp
+**/*.pro.user*
+**/*.pro.user.*
+
+# CMake generated files
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/compile_commands.json
+**/install_manifest.txt
+
+# Binaries and runtime artifacts
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+
+# Runtime data
+server/users.dat
+
+# IDE/editor artifacts
+.vscode/
+.idea/
+*.log
+Thumbs.db
+Desktop.ini
