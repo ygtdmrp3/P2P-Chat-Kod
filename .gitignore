@@ -1,0 +1,17 @@
+/build/
+**/build/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled artifacts
+*.obj
+*.o
+*.exe
+*.pdb
+*.dll
+*.lib
+*.a
